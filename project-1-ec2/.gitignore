@@ -1,0 +1,12 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform working directory
+.terraform/
+
+# Variable files (can contain secrets)
+*.tfvars
+
+# Plan files
+*.tfplan
