@@ -1,0 +1,13 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform working directory
+.terraform/
+
+# Terraform variables
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
